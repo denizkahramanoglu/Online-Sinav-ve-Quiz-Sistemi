@@ -42,7 +42,7 @@ export default function ExamsPage() {
   const handleDelete = async (id) => {
     if (!window.confirm('Bu sınavı silmek istediğinize emin misiniz?')) return;
     try {
-      await api.delete(/exams/);
+      await api.delete(`/exams/${id}`);
       fetchExams();
     } catch (err) {
       alert(err.response?.data?.message || 'Silme işlemi başarısız.');
@@ -98,13 +98,13 @@ export default function ExamsPage() {
               </div>
               <div style={{ display: 'flex', gap: 8, marginTop: 12 }}>
                 {user?.role === 'Student' && exam.isActive && (
-                  <Link to={/exams//take} style={{ padding: '6px 12px', background: '#16a34a', color: '#fff', textDecoration: 'none', borderRadius: 4, fontSize: 14 }}>
+                  <Link to={`/exams/${exam.id}/take`} style={{ padding: '6px 12px', background: '#16a34a', color: '#fff', textDecoration: 'none', borderRadius: 4, fontSize: 14 }}>
                     Sınava Gir
                   </Link>
                 )}
                 {user?.role === 'Teacher' && (
                   <>
-                    <Link to={/exams//edit} style={{ padding: '6px 12px', background: '#0284c7', color: '#fff', textDecoration: 'none', borderRadius: 4, fontSize: 14 }}>
+                    <Link to={`/exams/${exam.id}/edit`} style={{ padding: '6px 12px', background: '#0284c7', color: '#fff', textDecoration: 'none', borderRadius: 4, fontSize: 14 }}>
                       Düzenle / Sorular
                     </Link>
                     <button onClick={() => handleDelete(exam.id)} style={{ padding: '6px 12px', background: '#dc2626', color: '#fff', border: 'none', borderRadius: 4, cursor: 'pointer', fontSize: 14 }}>
