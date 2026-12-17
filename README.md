@@ -114,3 +114,28 @@ Kimlik doğrulama (`AuthControllerTests`) ve sınav/puanlama (`ExamAndSubmission
 | --- | --- | --- |
 | **Öğretmen** | `teacher@nku.edu.tr` | `Password123!` |
 | **Öğrenci** | `student@nku.edu.tr` | `Password123!` |
+
+---
+
+## Ekran Görüntüleri
+
+### 1. Giriş Ekranı
+![Giriş Ekranı](screenshots/login.png)
+
+### 2. Sınav Listesi, Arama ve Filtreleme
+![Sınav Listesi](screenshots/exams.png)
+
+### 3. Sınav Düzenleme ve Soru Yönetimi (Öğretmen)
+![Sınav Düzenleme ve Soru Yönetimi](screenshots/edit-exam.png)
+
+### 4. Sınav Çözme Ekranı (Öğrenci)
+![Sınav Çözme Ekranı](screenshots/take-exam.png)
+
+### 5. Canlı Yönetici Panosu (SSE)
+![Canlı Yönetici Panosu](screenshots/dashboard.png)
+
+---
+
+## Yapay Zekâ Aracı Kullanımı
+
+Bu projenin geliştirme sürecinde mimari planlama, hata ayıklama (ör. CORS, JWT yetkilendirme ve SSE akış yönetimi), xUnit birim test senaryolarının kurgulanması ve dokümantasyonun düzenlenmesi aşamalarında yapay zekâ araçlarından destek alınmıştır. Üretilen tüm kodlar incelenmiş, proje yapısına uygun şekilde uyarlanmış ve yerel ortamda uçtan uca test edilerek doğrulanmıştır.
